@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prr-gg"
+dynamic = ["version"]
+description = "CLI/SDK for publishing conversation histories to prr.gg"
+readme = { file = "README-pypi.md", content-type = "text/markdown" }
+requires-python = ">=3.9"
+dependencies = []
+authors = [
+  { name = "Nick Ludwig" },
+]
+keywords = [
+  "prr.gg",
+  "prompt-request",
+  "cli",
+  "sdk",
+  "agents",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Libraries",
+  "Topic :: Utilities",
+]
+
+[project.optional-dependencies]
+release = [
+  "build>=1.2.2",
+  "twine>=5.1.1",
+]
+
+[project.urls]
+Homepage = "https://prr.gg"
+Repository = "https://github.com/nick1udwig/prompt-request"
+Issues = "https://github.com/nick1udwig/prompt-request/issues"
+
+[project.scripts]
+prr-gg = "prr_gg.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "prr_gg._version.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["prr_gg*"]

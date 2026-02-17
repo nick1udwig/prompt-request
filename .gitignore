@@ -4,3 +4,9 @@
 /.env
 /.env.*
 /db_data
+/build
+/dist
+/*.egg-info
+/.venv
+__pycache__/
+*.py[cod]

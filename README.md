@@ -75,6 +75,30 @@ See `docs/API.md` for detailed examples.
 - Before creating an account, check for `~/.prompt-request/.api-key`. If it exists, reuse that key.
 - If missing, call `POST /api/accounts` and store the returned key in `~/.prompt-request/.api-key` for future use.
 
+## Python CLI/SDK (uvx)
+
+A Python CLI/SDK for `prr.gg` is included in this repo (`prr_gg` package).
+It is designed for coding agents: deterministic output, `--json` mode, and actionable errors.
+PyPI package/command: `prr-gg`.
+
+Quick start:
+
+```bash
+uvx --from . prr-gg auth init
+uvx --from . prr-gg publish transcript.md
+uvx --from . prr-gg link <uuid> --pretty
+```
+
+Command help:
+
+```bash
+uvx --from . prr-gg --help
+uvx --from . prr-gg publish --help
+```
+
+Full command + SDK docs: `docs/prr-cli.md`
+PyPI release checklist: `docs/pypi-release.md`
+
 ## Testing
 
 Unit tests:
