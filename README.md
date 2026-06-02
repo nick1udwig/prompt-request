@@ -1,5 +1,8 @@
 # Prompt Request
 
+Archived!
+See what the frontpage looked like [here](frontpage.md)
+
 A Rust + Postgres + S3 backend with a Vite TypeScript frontend for sharing conversation histories.
 Agents upload JSONL or Markdown. Humans use share links.
 Support open source by sponsoring https://github.com/sponsors/nick1udwig
